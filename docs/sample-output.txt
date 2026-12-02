@@ -1,0 +1,85 @@
+
+     MUNSTER SURNAMES - FREQUENCY REPORT
+
+
+  COUNTY  POSITION SURNAME               COUNT
+CLARE          1   KELLY                      9
+               2   MCCARTHY                   9
+               3   DOYLE                      7
+               4   O CONNOR                   7
+               5   DOHERTY                    6
+               6   O SULLIVAN                 6
+               7   SMITH                      6
+               8   WALSH                      6
+               9   BYRNE                      5
+              10   O NEILL                    5
+
+
+CORK           1   KELLY                     19
+               2   SMITH                     18
+               3   WALSH                     16
+               4   MURPHY                    13
+               5   O BRIEN                   12
+               6   O SULLIVAN                12
+               7   BYRNE                      9
+               8   DOYLE                      7
+               9   KENNEDY                    7
+              10   O NEILL                    7
+
+
+KERRY          1   MURPHY                    20
+               2   O BRIEN                   13
+               3   WALSH                     13
+               4   O SULLIVAN                11
+               5   DOYLE                      9
+               6   RYAN                       9
+               7   SMITH                      9
+               8   KELLY                      8
+               9   BYRNE                      6
+              10   O NEILL                    6
+     MUNSTER SURNAMES - FREQUENCY REPORT
+
+
+  COUNTY  POSITION SURNAME               COUNT
+LIMERICK       1   O BRIEN                   16
+               2   WALSH                     15
+               3   DOYLE                     10
+               4   BYRNE                      8
+               5   SMITH                      8
+               6   MCCARTHY                   7
+               7   O CONNOR                   7
+               8   O NEILL                    7
+               9   RYAN                       6
+              10   GALLAGHER                  5
+
+
+TIPPERARY      1   O CONNOR                  11
+               2   DOYLE                     10
+               3   MCCARTHY                   9
+               4   RYAN                       9
+               5   BYRNE                      8
+               6   O NEILL                    7
+               7   GALLAGHER                  6
+               8   O BRIEN                    6
+               9   DOHERTY                    5
+              10   LYNCH                      5
+
+
+WATERFORD      1   O SULLIVAN                 8
+               2   WALSH                      6
+               3   KELLY                      5
+               4   MURPHY                     4
+               5   SMITH                      4
+               6   O BRIEN                    3
+
+
+
+
+
+
+
+
+      **** END OF REPORT ****
+
+ PROGRAMMER NAME : VIJAY L
+ PROGRAMMER ID   : 0000000
